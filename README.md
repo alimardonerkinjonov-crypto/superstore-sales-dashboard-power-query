@@ -27,3 +27,13 @@ An automated, end-to-end data pipeline and interactive executive dashboard built
 * **Data Visualization & Dashboard Design** (Pivot Charts, Dynamic Slicers, UI Layout)
 * <img width="2481" height="1755" alt="Dashboard_page-0001" src="https://github.com/user-attachments/assets/de0546af-808b-4652-877b-36010db22359" />
 
+
+## Repository structure
+- `Superstore Dashboard.xlsx` – Power Query model, pivot tables and dashboard
+- `Monthly_Data/` – 48 monthly sales files (Jan 2015 – Dec 2018) consumed by Power Query
+
+## How to refresh the dashboard
+1. Download or clone this repository.
+2. Open `Superstore Dashboard.xlsx` and go to **Data → Get Data → Data Source Settings**.
+3. Select the folder source, click **Change Source**, and point it to the `Monthly_Data` folder on your computer.
+4. Click **Data → Refresh All**. Adding a new monthly CSV to the folder and refreshing extends the dashboard automatically.
